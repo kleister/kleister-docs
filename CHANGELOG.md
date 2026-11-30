@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.2.1](https://github.com/kleister/kleister-docs/compare/v2.2.0...v2.2.1) (2026-11-30)
+
+* **locks:** lock file maintenance ([#298](https://github.com/kleister/kleister-docs/issues/298)) ([c1f78d3](https://github.com/kleister/kleister-docs/commit/c1f78d344acda61ac0969cd7cc1c1198ca6f7861))
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.171.0 ([#300](https://github.com/kleister/kleister-docs/issues/300)) ([ef8944b](https://github.com/kleister/kleister-docs/commit/ef8944b10363cf7c9f987b1ec7f6fbbf28647718))
+* **mise:** update dependency prek to v0.5.12 ([#297](https://github.com/kleister/kleister-docs/issues/297)) ([582cb19](https://github.com/kleister/kleister-docs/commit/582cb19ca312df466bcd8ffc10f25ed2364ea567))
+* **patch:** update dependency postcss to v8.5.34 ([#299](https://github.com/kleister/kleister-docs/issues/299)) ([0c10db4](https://github.com/kleister/kleister-docs/commit/0c10db4a10f37dd6085332afabb0bd7e6647efb9))
+
 ## [2.2.0](https://github.com/kleister/kleister-docs/compare/v2.1.5...v2.2.0) (2026-11-23)
 
 * **locks:** lock file maintenance ([#296](https://github.com/kleister/kleister-docs/issues/296)) ([6e92c72](https://github.com/kleister/kleister-docs/commit/6e92c727ac9459a09e21cea609023b9ecdc2a1d1))
