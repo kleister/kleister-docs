@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.2.2](https://github.com/kleister/kleister-docs/compare/v2.2.1...v2.2.2) (2026-12-07)
+
+* **locks:** lock file maintenance ([#304](https://github.com/kleister/kleister-docs/issues/304)) ([9841c02](https://github.com/kleister/kleister-docs/commit/9841c02925beb7b0c63c11c001e4734183cea4c2))
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.171.1 ([#303](https://github.com/kleister/kleister-docs/issues/303)) ([884021c](https://github.com/kleister/kleister-docs/commit/884021cd9d27bfa3655376d21734f06f6a5a28a4))
+* **mise:** update dependency prek to v0.6.0 ([#302](https://github.com/kleister/kleister-docs/issues/302)) ([262d4ae](https://github.com/kleister/kleister-docs/commit/262d4aec38e5eefb5952263d4c8f74a6222adc40))
+* **mise:** update dependency prek to v0.6.1 ([#305](https://github.com/kleister/kleister-docs/issues/305)) ([f07c16c](https://github.com/kleister/kleister-docs/commit/f07c16c587a2928abc8c908baf3f8bc42c52f8c2))
+* **patch:** update dependency autoprefixer to v10.7.1 ([#301](https://github.com/kleister/kleister-docs/issues/301)) ([131a29e](https://github.com/kleister/kleister-docs/commit/131a29e5ef232cfb741b1d8e9d0b7c25350b9410))
+
 ## [2.2.1](https://github.com/kleister/kleister-docs/compare/v2.2.0...v2.2.1) (2026-11-30)
 
 * **locks:** lock file maintenance ([#298](https://github.com/kleister/kleister-docs/issues/298)) ([c1f78d3](https://github.com/kleister/kleister-docs/commit/c1f78d344acda61ac0969cd7cc1c1198ca6f7861))
