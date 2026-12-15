@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.2.3](https://github.com/kleister/kleister-docs/compare/v2.2.2...v2.2.3) (2026-12-15)
+
+### Dependencies
+
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#308](https://github.com/kleister/kleister-docs/issues/308)) ([666e310](https://github.com/kleister/kleister-docs/commit/666e310e7fc081d479f3ae1a94dfb9d2859a322d))
+* **mise:** update dependency hugo to v0.171.2 ([#306](https://github.com/kleister/kleister-docs/issues/306)) ([1091515](https://github.com/kleister/kleister-docs/commit/1091515d2441f0e8bd664e45599e876513367fd2))
+* **mise:** update dependency hugo to v0.172.0 ([#307](https://github.com/kleister/kleister-docs/issues/307)) ([8a36bed](https://github.com/kleister/kleister-docs/commit/8a36bedbed718c0dc83fb9ff3bd2acbc3407f671))
+* **mise:** update dependency hugo to v0.172.1 ([#309](https://github.com/kleister/kleister-docs/issues/309)) ([f6fdf53](https://github.com/kleister/kleister-docs/commit/f6fdf538a894eef382d59a8c15b553115207c28e))
+* **mise:** update dependency hugo to v0.172.2 ([#310](https://github.com/kleister/kleister-docs/issues/310)) ([462e571](https://github.com/kleister/kleister-docs/commit/462e571eba122ba2105e875ca0810a7517555607))
+* **mise:** update dependency hugo to v0.172.3 ([#311](https://github.com/kleister/kleister-docs/issues/311)) ([7be7d49](https://github.com/kleister/kleister-docs/commit/7be7d49f2f664c57fb9a22a7c3e1ee4954879b01))
+* **patch:** update dependency postcss to v8.5.35 ([#312](https://github.com/kleister/kleister-docs/issues/312)) ([15234ce](https://github.com/kleister/kleister-docs/commit/15234cea65a0a5ec92b9edaec8ea49b693dd3082))
+
 ## [2.2.2](https://github.com/kleister/kleister-docs/compare/v2.2.1...v2.2.2) (2026-12-07)
 
 * **locks:** lock file maintenance ([#304](https://github.com/kleister/kleister-docs/issues/304)) ([9841c02](https://github.com/kleister/kleister-docs/commit/9841c02925beb7b0c63c11c001e4734183cea4c2))
