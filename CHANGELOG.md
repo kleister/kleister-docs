@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.0.0](https://github.com/kleister/kleister-docs/compare/v2.2.3...v3.0.0) (2026-12-21)
+
+### Features
+
+* replaced hugo with astro website ([77609d1](https://github.com/kleister/kleister-docs/commit/77609d1796aa70587f18806d1007b8ead66fbb04))
+
+### Bugfixes
+
+* override postcss-selector-parser to patched 6.1.5 ([34e5278](https://github.com/kleister/kleister-docs/commit/34e52781cd0bcd0fa2a67cade51f3daddcf6d64f))
+
+### Dependencies
+
+* **major:** update dependency postcss-selector-parser to v7 ([#318](https://github.com/kleister/kleister-docs/issues/318)) ([a081d24](https://github.com/kleister/kleister-docs/commit/a081d240a528f8552e06e678a49ff8be4d06cafb))
+* **mise:** update dependency prek to v0.6.2 ([#319](https://github.com/kleister/kleister-docs/issues/319)) ([bb7b3d7](https://github.com/kleister/kleister-docs/commit/bb7b3d7175e00915b983326453367a9447f48b3f))
+* **patch:** update dependency postcss-selector-parser to v6.1.6 ([#317](https://github.com/kleister/kleister-docs/issues/317)) ([3a0da9c](https://github.com/kleister/kleister-docs/commit/3a0da9c6c69dab68002a03547c3a7ab8c21d2cf0))
+* **patch:** update dependency prettier to v3.10.3 ([#314](https://github.com/kleister/kleister-docs/issues/314)) ([559ff54](https://github.com/kleister/kleister-docs/commit/559ff544ff83a07708478283e839c3e2d6ce5f0b))
+
 ## [2.2.3](https://github.com/kleister/kleister-docs/compare/v2.2.2...v2.2.3) (2026-12-15)
 
 ### Dependencies
