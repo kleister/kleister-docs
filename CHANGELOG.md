@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.0.1](https://github.com/kleister/kleister-docs/compare/v3.0.0...v3.0.1) (2026-12-28)
+
+### Dependencies
+
+* **patch:** update dependency astro to v7.5.3 ([#320](https://github.com/kleister/kleister-docs/issues/320)) ([0c30bc1](https://github.com/kleister/kleister-docs/commit/0c30bc1fbc7e6025a37979e1056dc0dc83268812))
+
 ## [3.0.0](https://github.com/kleister/kleister-docs/compare/v2.2.3...v3.0.0) (2026-12-21)
 
 ### Features
